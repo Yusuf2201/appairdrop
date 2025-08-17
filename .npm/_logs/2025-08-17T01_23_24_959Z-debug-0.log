@@ -1,0 +1,33 @@
+0 verbose cli /usr/bin/node /usr/bin/npm
+1 info using npm@10.8.2
+2 info using node@v20.19.4
+3 silly config load:file:/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/root/airdrop-app/.npmrc
+5 silly config load:file:/root/.npmrc
+6 silly config load:file:/usr/etc/npmrc
+7 verbose title npm create vite@latest frontend
+8 verbose argv "create" "vite@latest" "frontend"
+9 verbose logfile logs-max:10 dir:/root/.npm/_logs/2025-08-17T01_23_24_959Z-
+10 verbose logfile /root/.npm/_logs/2025-08-17T01_23_24_959Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 http fetch GET 200 https://registry.npmjs.org/create-vite 101ms (cache miss)
+14 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+15 silly idealTree buildDeps
+16 silly fetch manifest create-vite@7.1.1
+17 silly packumentCache full:https://registry.npmjs.org/create-vite cache-miss
+18 http fetch GET 200 https://registry.npmjs.org/create-vite 663ms (cache miss)
+19 silly packumentCache full:https://registry.npmjs.org/create-vite set size:undefined disposed:false
+20 silly placeDep ROOT create-vite@7.1.1 OK for:  want: 7.1.1
+21 silly reify moves {}
+22 silly audit bulk request { 'create-vite': [ '7.1.1' ] }
+23 silly tarball no local data for create-vite@https://registry.npmjs.org/create-vite/-/create-vite-7.1.1.tgz. Extracting by manifest.
+24 http fetch GET 200 https://registry.npmjs.org/create-vite/-/create-vite-7.1.1.tgz 116ms (cache miss)
+25 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 239ms
+26 silly audit report {}
+27 verbose cwd /root/airdrop-app
+28 verbose os Linux 6.14.0-23-generic
+29 verbose node v20.19.4
+30 verbose npm  v10.8.2
+31 verbose exit 0
+32 info ok
